@@ -6,9 +6,9 @@ crops with different schedules, and harvest before the crows and the frost take 
 Everything — art, sound, names — is original; the game is plain static files under `game/`
 (no build step, no network, ES modules only).
 
-![badge](https://make.fun/badge/best-gardening-game-20261201-2200/entry.svg)
-![badge](https://make.fun/badge/best-gardening-game-20261201-2200/valid.svg)
-![badge](https://make.fun/badge/best-gardening-game-20261201-2200/rank.svg)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/lewismarilyn177-spec/tillstone-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/lewismarilyn177-spec/tillstone-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 ## Play
 
